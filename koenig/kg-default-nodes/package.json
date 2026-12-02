@@ -75,7 +75,7 @@
     "@tryghost/kg-markdown-html-renderer": "workspace:~",
     "clsx": "catalog:",
     "entities": "catalog:",
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.0.1",
     "jsdom": "catalog:",
     "lexical": "0.13.1",
     "lodash": "catalog:",
